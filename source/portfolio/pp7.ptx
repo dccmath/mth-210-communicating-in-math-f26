@@ -21,7 +21,7 @@
 	<ol>
 		<li><p>First, read out loud and discuss this as a team: <url href="https://gvsuoer.github.io/sundstrom-textbook/S_otherinduction.html#subsection-79">Using the second principle of mathematical induction</url> (textbook, near the end of Section 4.2). Compare this to how <q>regular</q> induction works -- pay special attention to the <em>assumptions</em> in the inductive step.</p></li>
 		<li><p>Then read out loud <xref ref="pp-7-induction-tips" text="title"/> below. Read through the sample proof and notes carefully, and ask Dr. Clark questions about all of it! To test yourselves, answer this question: How are the <em>assumptions</em> in the inductive step different between strong and regular induction?</p></li>
-		<li><p>Finally, read this out loud: The Lucas numbers are a recursive sequence of numbers, similar to the Fibonacci numbers. The Lucas numbers <m>L_{1}, L_{2}, L_{3}, \ldots, L_{n}, \ldots</m> are defined as: <md>L_{1} = 1, \; L_{2} = 3, \text{ and } L_{n+2} = L_{n+1} + L_{n} \text{ for each natural number } n \geq 3.</md></p></li>
+		<li><p>Finally, read this out loud: The Lucas numbers are a recursive sequence of numbers, similar to the Fibonacci numbers. The Lucas numbers <m>L_{1}, L_{2}, L_{3}, \ldots, L_{n}, \ldots</m> are defined as: <md>L_{1} = 1, \; L_{2} = 3, \text{ and } L_{n} = L_{n} + L_{n-1} \text{ for each natural number } n \geq 3.</md></p></li>
 		<li><p>Work together as a team to prove the theorem at the top of this page. Structure your draft to clearly show each key part of an induction proof.</p></li>
 		<li><p><em>Important hints:</em>
 			<ol>
