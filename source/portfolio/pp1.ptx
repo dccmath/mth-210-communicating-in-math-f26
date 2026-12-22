@@ -6,7 +6,7 @@
   <introduction>
 	<theorem>
 		<statement>
-			<p>If <m>n</m> is an even integer, then <m>n^{2} + 8n + 9</m> is an odd integer.</p>
+			<p>If <m>n</m> is an odd integer, then <m>3n^{2} + 4n + 5</m> is an even integer.</p>
 		</statement>
 	</theorem>
   </introduction>
